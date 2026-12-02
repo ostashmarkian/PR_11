@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="Lab_11_1/Lab_11_1.vcxproj" Id="e5d06315-16ed-412c-82ac-3aefd5ee5cff" />
+  <Project Path="Lab_11_2/Lab_11_2.vcxproj" Id="7148d2af-68cb-406d-b310-78dde085bffc" />
+  <Project Path="UnitTest11_1/UnitTest11_1.vcxproj" Id="07ab32f2-0ba9-4c76-a415-01990fa6ad07" />
+  <Project Path="UnitTest11_2/UnitTest11_2.vcxproj" Id="c621879b-3ed3-4d83-bde1-28347b824bfc" />
+</Solution>
